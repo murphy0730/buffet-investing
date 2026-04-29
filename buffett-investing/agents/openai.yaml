@@ -1,0 +1,6 @@
+interface:
+  display_name: "巴菲特投资分析"
+  short_description: "用巴菲特原则分析投资决策与风险"
+  default_prompt: "Use $buffett-investing to analyze this investment decision with Buffett-style discipline."
+policy:
+  allow_implicit_invocation: true
